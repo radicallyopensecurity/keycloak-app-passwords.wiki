@@ -1,11 +1,16 @@
 ## Screencast
 
-![app-passwords](https://github.com/user-attachments/assets/57c0253b-8485-41c3-ae24-2c48f552c68b)
+![app-passwords](https://github.com/user-attachments/assets/7c87da49-17fc-414c-baab-2ffc0c81d117)
 
 ## Account App Passwords Overview
 
-![app-passwords-overview](https://github.com/user-attachments/assets/b9c0df0d-9ca4-405c-b16d-f68ec9f0079b)
+![app-passwords-overview](https://github.com/user-attachments/assets/68870567-d30b-498a-aaef-80541a78ea7a)
 
 ## Account App Passwords Generated
 
-![app-passwords-generated](https://github.com/user-attachments/assets/9248ba9e-cdc7-490a-a27b-d80442990cf8)
+![app-passwords-generated](https://github.com/user-attachments/assets/e507fd76-2015-4772-a21a-66e53e4909c3)
+
+## Account App Passwords Revealed
+
+![app-passwords-revealed](https://github.com/user-attachments/assets/a6823a5a-c89f-416a-8b03-99eafba9d5c9)
+
